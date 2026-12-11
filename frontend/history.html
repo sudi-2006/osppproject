@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activity History</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>ProcessSim</h2>
+    <p class="menu-title">MAIN MENU</p>
+
+    <a href="index.html">🏠 Dashboard</a>
+    <a href="process.html">⚙ Process Management</a>
+    <a href="diagram.html">🔄 State Diagram</a>
+    <a href="history.html" class="active">📋 Activity History</a>
+</div>
+
+<div class="main-content">
+
+    <header>
+        <div>
+            <h1>Activity History</h1>
+            <p>Track all process state transitions.</p>
+        </div>
+    </header>
+
+    <section class="card">
+        <h2>Recent Activities</h2>
+
+        <ul id="history" class="history-list">
+            <li>No activities yet. Create a process to get started!</li>
+        </ul>
+
+        <button id="clearHistory">Clear History</button>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
