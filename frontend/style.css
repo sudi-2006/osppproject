@@ -1,0 +1,1349 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #B8A1D9;
+    color: #302044;
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+
+.sidebar {
+    width: 250px;
+    background: #6B4C9A;
+    color: white;
+    padding: 30px 20px;
+    min-height: 100vh;
+    position: fixed;
+    left: 0;
+    top: 0;
+}
+
+.sidebar h2 {
+    margin-bottom: 40px;
+    font-size: 25px;
+}
+
+.menu-title {
+    font-size: 12px;
+    color: #D8C9EF;
+    margin-bottom: 15px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 14px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background: #A98BD4;
+    color: #302044;
+}
+
+/* Main Content */
+
+.main-content {
+    margin-left: 250px;
+    padding: 35px;
+    width: calc(100% - 250px);
+}
+
+/* Header */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #59466F;
+}
+
+.profile {
+    background: #6B4C9A;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+/* Cards */
+
+.card,
+.welcome-card,
+.stat-card {
+    background: #E6D9F5;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 15px rgba(65, 35, 100, 0.12);
+}
+
+.card h2 {
+    margin-bottom: 20px;
+    color: #6B4C9A;
+}
+
+.card p {
+    line-height: 1.7;
+}
+
+/* Welcome */
+
+.welcome-card {
+    background: linear-gradient(120deg, #8056B8, #A98BD4);
+    color: white;
+    padding: 35px;
+}
+
+.welcome-card h2 {
+    font-size: 26px;
+    margin-bottom: 12px;
+}
+
+.welcome-card p {
+    margin-bottom: 22px;
+}
+
+/* Buttons */
+
+button,
+.main-btn {
+    background: #8056B8;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    margin: 5px;
+    transition: 0.3s;
+}
+
+button:hover,
+.main-btn:hover {
+    background: #6B4C9A;
+    transform: translateY(-2px);
+}
+
+/* Statistics */
+
+.section-title {
+    margin-bottom: 20px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.stat-card {
+    text-align: center;
+}
+
+.stat-card h3 {
+    color: #6B4C9A;
+    font-size: 15px;
+}
+
+.stat-card p {
+    font-size: 35px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* Inputs */
+
+input,
+select {
+    padding: 13px;
+    border: 1px solid #B39AD2;
+    border-radius: 8px;
+    background: white;
+    color: #302044;
+    margin: 8px;
+    outline: none;
+}
+
+input:focus,
+select:focus {
+    border-color: #8056B8;
+}
+
+/* Process Diagram */
+
+.diagram {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 35px 0;
+}
+
+.state {
+    padding: 20px 25px;
+    border-radius: 12px;
+    color: #302044;
+    font-weight: bold;
+    min-width: 115px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.new {
+    background: #D9C9F5;
+}
+
+.ready {
+    background: #B8DCF5;
+}
+
+.running {
+    background: #BDE8CB;
+}
+
+.waiting {
+    background: #F5E3A8;
+}
+
+.terminated {
+    background: #F3BDBD;
+}
+
+.state.active {
+    outline: 4px solid #8056B8;
+    transform: scale(1.08);
+    box-shadow: 0 0 15px rgba(107, 76, 154, 0.4);
+}
+
+.transition-info {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    margin-top: 25px;
+}
+
+.transition-info h3 {
+    margin-bottom: 15px;
+    color: #6B4C9A;
+}
+
+/* Tables */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th,
+td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #C9B4E2;
+}
+
+th {
+    background: #8056B8;
+    color: white;
+}
+
+tr:hover {
+    background: #D8C9EF;
+}
+
+/* History */
+
+.history-list {
+    padding-left: 25px;
+    margin-bottom: 20px;
+}
+
+.history-list li {
+    padding: 12px;
+    border-bottom: 1px solid #C9B4E2;
+}
+
+/* Message */
+
+#message {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #6B4C9A;
+}
+
+/* Responsive */
+
+@media(max-width: 850px) {
+    .sidebar {
+        width: 190px;
+    }
+
+    .main-content {
+        margin-left: 190px;
+        width: calc(100% - 190px);
+        padding: 20px;
+    }
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 600px) {
+    body {
+        display: block;
+    }
+
+    .sidebar {
+        position: relative;
+        width: 100%;
+        min-height: auto;
+    }
+
+    .main-content {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ==================================
+   PROCESSFLOW DASHBOARD DESIGN
+================================== */
+
+.main-content {
+    padding: 35px;
+    overflow-x: hidden;
+}
+
+/* HEADER */
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.welcome-small {
+    color: #8056B8;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.dashboard-header h1 {
+    font-size: 30px;
+    color: #302044;
+    margin: 8px 0;
+}
+
+.subtitle {
+    color: #756681;
+}
+
+.live-status {
+    background: #e4f8ed;
+    color: #23834e;
+    padding: 11px 18px;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.live-dot {
+    display: inline-block;
+    width: 9px;
+    height: 9px;
+    background: #28b86c;
+    border-radius: 50%;
+    margin-right: 7px;
+}
+
+
+/* WELCOME BANNER */
+
+.welcome-banner {
+    background: linear-gradient(120deg, #7046a5, #a17bd1);
+    border-radius: 20px;
+    padding: 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    margin-bottom: 35px;
+    box-shadow: 0 10px 25px rgba(92, 54, 143, 0.2);
+}
+
+.banner-content {
+    max-width: 650px;
+}
+
+.banner-label {
+    font-size: 11px;
+    letter-spacing: 2px;
+    opacity: 0.85;
+}
+
+.banner-content h2 {
+    font-size: 30px;
+    margin: 15px 0;
+}
+
+.banner-content p {
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+
+.banner-button {
+    display: inline-block;
+    background: white;
+    color: #7046a5;
+    padding: 12px 20px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.banner-button:hover {
+    transform: translateY(-3px);
+}
+
+.banner-icon {
+    font-size: 100px;
+    opacity: 0.25;
+    padding: 20px;
+}
+
+
+/* SECTION HEADINGS */
+
+.dashboard-section,
+.distribution-section,
+.quick-section {
+    margin-bottom: 35px;
+}
+
+.section-heading {
+    margin-bottom: 20px;
+}
+
+.section-heading h2 {
+    color: #302044;
+    font-size: 21px;
+    margin-bottom: 6px;
+}
+
+.section-heading p {
+    color: #806f91;
+    font-size: 13px;
+}
+
+
+/* STATISTICS CARDS */
+
+.showcase-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.showcase-card {
+    background: #ffffff;
+    padding: 22px;
+    border-radius: 17px;
+    border: 1px solid #eee4f8;
+    box-shadow: 0 5px 18px rgba(66, 40, 90, 0.06);
+    transition: 0.3s;
+}
+
+.showcase-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(66, 40, 90, 0.12);
+}
+
+.showcase-icon {
+    width: 45px;
+    height: 45px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    margin-bottom: 17px;
+}
+
+.showcase-card p {
+    color: #766783;
+    font-size: 13px;
+}
+
+.showcase-card h2 {
+    color: #302044;
+    font-size: 32px;
+    margin: 8px 0;
+}
+
+.showcase-card span {
+    color: #9b8ca8;
+    font-size: 11px;
+}
+
+.total-card .showcase-icon {
+    background: #eee3fc;
+    color: #8056B8;
+}
+
+.ready-card .showcase-icon {
+    background: #e1edff;
+    color: #3977c9;
+}
+
+.running-card .showcase-icon {
+    background: #dff7e9;
+    color: #23945a;
+}
+
+.waiting-card .showcase-icon {
+    background: #fff0d9;
+    color: #db902d;
+}
+
+
+/* DISTRIBUTION CARD */
+
+.distribution-card {
+    background: white;
+    padding: 28px;
+    border-radius: 17px;
+    box-shadow: 0 5px 18px rgba(66, 40, 90, 0.06);
+}
+
+.distribution-row {
+    margin-bottom: 22px;
+}
+
+.distribution-row:last-child {
+    margin-bottom: 0;
+}
+
+.distribution-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #554466;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.distribution-info strong {
+    margin-left: auto;
+}
+
+.distribution-dot {
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+}
+
+.new-dot, .new-fill {
+    background: #a78bfa;
+}
+
+.ready-dot, .ready-fill {
+    background: #5796e8;
+}
+
+.running-dot, .running-fill {
+    background: #35b77b;
+}
+
+.waiting-dot, .waiting-fill {
+    background: #efa83f;
+}
+
+.terminated-dot, .terminated-fill {
+    background: #e47791;
+}
+
+.progress-background {
+    width: 100%;
+    height: 9px;
+    background: #f0eaf6;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0%;
+    border-radius: 20px;
+    transition: width 0.6s ease;
+}
+
+
+/* QUICK ACTIONS */
+
+.quick-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.quick-card {
+    background: white;
+    padding: 24px;
+    border-radius: 16px;
+    text-decoration: none;
+    border: 1px solid #eee4f8;
+    transition: 0.3s;
+}
+
+.quick-card:hover {
+    transform: translateY(-5px);
+    border-color: #a17bd1;
+}
+
+.quick-card i {
+    font-size: 28px;
+    color: #8056B8;
+    margin-bottom: 15px;
+}
+
+.quick-card h3 {
+    color: #302044;
+    margin-bottom: 8px;
+}
+
+.quick-card p {
+    color: #897b96;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+
+/* FOOTER */
+
+.dashboard-footer {
+    text-align: center;
+    padding: 25px 0;
+    color: #887995;
+    font-size: 12px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+
+    .showcase-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .main-content {
+        padding: 18px;
+    }
+
+    .dashboard-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .welcome-banner {
+        padding: 23px;
+    }
+
+    .banner-icon {
+        display: none;
+    }
+
+    .showcase-grid,
+    .quick-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* =====================================
+   ANIMATED PROCESS STATE DIAGRAM
+===================================== */
+
+.diagram-page {
+    padding: 35px;
+}
+
+.diagram-intro {
+    background: #E6D9F5;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.diagram-intro h2 {
+    color: #56377F;
+    margin-bottom: 10px;
+}
+
+.diagram-intro p {
+    color: #665477;
+    line-height: 1.7;
+}
+
+
+/* DIAGRAM CONTAINER */
+
+.state-diagram-container {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(60, 35, 90, 0.08);
+    overflow-x: auto;
+}
+
+.diagram-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.diagram-heading h2 {
+    color: #56377F;
+}
+
+.diagram-heading span {
+    background: #EDE4FA;
+    color: #8056B8;
+    padding: 9px 14px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+
+/* STATE ROW */
+
+.diagram-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    min-width: 850px;
+}
+
+
+/* STATE CARDS */
+
+.state-card {
+    flex: 1;
+    min-width: 150px;
+    min-height: 220px;
+    padding: 20px 12px;
+    text-align: center;
+    border-radius: 17px;
+    border: 2px solid transparent;
+    transition: all 0.4s ease;
+    position: relative;
+}
+
+.state-card h3 {
+    margin: 12px 0 7px;
+    font-size: 17px;
+}
+
+.state-card p {
+    font-size: 12px;
+    color: #71617F;
+}
+
+.state-icon {
+    font-size: 32px;
+}
+
+.state-count {
+    margin-top: 15px;
+    font-size: 12px;
+    color: #604C76;
+    font-weight: bold;
+}
+
+
+/* STATE COLORS */
+
+.state-card.new {
+    background: #F0E9FF;
+    color: #8056B8;
+}
+
+.state-card.ready {
+    background: #E5EFFF;
+    color: #3977C9;
+}
+
+.state-card.running {
+    background: #E1F8EA;
+    color: #23945A;
+}
+
+.state-card.waiting {
+    background: #FFF2DE;
+    color: #D9912D;
+}
+
+.state-card.terminated {
+    background: #FFE7ED;
+    color: #D45D7D;
+}
+
+
+/* ACTIVE STATE ANIMATION */
+
+.state-card.active {
+    border-color: currentColor;
+    transform: translateY(-7px) scale(1.03);
+    box-shadow: 0 10px 25px rgba(90, 60, 120, 0.18);
+}
+
+.state-card.active .state-icon {
+    animation: statePulse 1.2s infinite;
+}
+
+@keyframes statePulse {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+
+/* PROCESS CHIPS */
+
+.state-processes {
+    margin-top: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.process-chip {
+    background: white;
+    color: #49375B;
+    padding: 7px;
+    border-radius: 7px;
+    font-size: 11px;
+    box-shadow: 0 2px 7px rgba(0,0,0,0.07);
+    animation: chipAppear 0.4s ease;
+    overflow-wrap: anywhere;
+}
+
+@keyframes chipAppear {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* ARROWS */
+
+.flow-arrow {
+    min-width: 85px;
+    text-align: center;
+    color: #8056B8;
+    font-size: 22px;
+}
+
+.flow-arrow span {
+    display: block;
+    font-size: 10px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.flow-arrow i {
+    animation: arrowMove 1.2s infinite;
+}
+
+@keyframes arrowMove {
+    0%, 100% {
+        transform: translateX(0);
+    }
+
+    50% {
+        transform: translateX(7px);
+    }
+}
+
+
+/* SECOND ROW */
+
+.diagram-bottom {
+    display: flex;
+    justify-content: space-around;
+    margin: 20px 0;
+    min-width: 850px;
+}
+
+.transition-label {
+    color: #8056B8;
+    font-size: 11px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.transition-label i {
+    display: block;
+    margin-bottom: 7px;
+    font-size: 18px;
+}
+
+
+/* BOTTOM ROW */
+
+.bottom-row {
+    margin-top: 10px;
+}
+
+.return-info {
+    flex: 1;
+    text-align: center;
+    color: #8056B8;
+    padding: 15px;
+    background: #F3ECFA;
+    border-radius: 14px;
+}
+
+.return-info i {
+    font-size: 25px;
+}
+
+.return-info h3 {
+    margin: 10px 0;
+}
+
+.return-info p {
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+
+/* LEGEND */
+
+.diagram-legend {
+    background: #E6D9F5;
+    margin-top: 30px;
+    padding: 25px;
+    border-radius: 17px;
+}
+
+.diagram-legend h2 {
+    color: #56377F;
+    margin-bottom: 20px;
+}
+
+.legend-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 17px;
+    color: #574568;
+    font-size: 13px;
+}
+
+.legend-dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-right: 8px;
+}
+
+@media (max-width: 650px) {
+
+    .diagram-page {
+        padding: 18px;
+    }
+
+    .legend-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* =====================================
+   PHASE 3 - PROCESS MANAGEMENT
+===================================== */
+
+.process-create-card,
+.process-controls-card {
+    background: white;
+    padding: 28px;
+    border-radius: 18px;
+    margin-bottom: 28px;
+    box-shadow: 0 6px 20px rgba(60, 35, 90, 0.07);
+}
+
+.process-card-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #7046a5;
+    margin-bottom: 22px;
+}
+
+.process-card-heading i {
+    font-size: 25px;
+}
+
+.process-card-heading h2 {
+    font-size: 21px;
+}
+
+.create-process-form {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.create-process-form input {
+    flex: 1;
+    min-width: 200px;
+    padding: 14px;
+    border: 1px solid #d7c6e9;
+    border-radius: 10px;
+    font-size: 14px;
+    outline: none;
+}
+
+.create-process-form input:focus {
+    border-color: #8056B8;
+    box-shadow: 0 0 0 3px #eee3fc;
+}
+
+.create-process-form button {
+    background: #8056B8;
+    color: white;
+    border: none;
+    padding: 14px 22px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.create-process-form button:hover {
+    background: #684397;
+    transform: translateY(-2px);
+}
+
+.form-hint {
+    color: #9988a7;
+    font-size: 12px;
+    margin-top: 14px;
+}
+
+
+/* PROCESS CONTROLS */
+
+.process-controls-card h2 {
+    color: #56377F;
+    margin-bottom: 10px;
+}
+
+.control-description {
+    color: #887995;
+    font-size: 13px;
+    margin-bottom: 22px;
+}
+
+.control-select {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 22px;
+}
+
+.control-select label {
+    color: #554466;
+    font-weight: bold;
+}
+
+.control-select select {
+    padding: 12px 18px;
+    border-radius: 9px;
+    border: 1px solid #d7c6e9;
+    background: #faf7ff;
+    outline: none;
+}
+
+.transition-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.transition-buttons button {
+    background: #8056B8;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.transition-buttons button:hover {
+    background: #603b91;
+    transform: translateY(-3px);
+}
+
+.process-message {
+    margin-top: 18px;
+    font-size: 14px;
+    font-weight: bold;
+    min-height: 20px;
+}
+
+.process-message.success {
+    color: #23945A;
+}
+
+.process-message.error {
+    color: #d34b65;
+}
+
+
+/* PROCESS LIST */
+
+.process-list-section {
+    margin-top: 35px;
+}
+
+.monitor-badge {
+    background: #e4f8ed;
+    color: #23945A;
+    padding: 9px 13px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.monitor-badge i {
+    font-size: 8px;
+    margin-right: 5px;
+}
+
+.process-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+
+/* INDIVIDUAL PROCESS CARD */
+
+.process-item-card {
+    background: white;
+    border-radius: 17px;
+    padding: 23px;
+    border: 1px solid #eee4f8;
+    box-shadow: 0 5px 18px rgba(60, 35, 90, 0.06);
+    transition: 0.3s;
+    animation: processCardAppear 0.45s ease;
+}
+
+.process-item-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(60, 35, 90, 0.12);
+}
+
+@keyframes processCardAppear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+.process-item-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.process-item-icon {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #eee3fc;
+    color: #8056B8;
+    border-radius: 12px;
+    font-size: 20px;
+}
+
+.process-pid {
+    color: #9988a7;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.process-item-card h3 {
+    color: #302044;
+    font-size: 20px;
+    margin-bottom: 12px;
+    overflow-wrap: anywhere;
+}
+
+
+/* STATE BADGES */
+
+.process-state-badge {
+    display: inline-block;
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+.badge-new {
+    background: #eee5ff;
+    color: #8056B8;
+}
+
+.badge-ready {
+    background: #e5efff;
+    color: #3977c9;
+}
+
+.badge-running {
+    background: #e0f7e9;
+    color: #23945a;
+}
+
+.badge-waiting {
+    background: #fff0d9;
+    color: #d9912d;
+}
+
+.badge-terminated {
+    background: #ffe7ed;
+    color: #d45d7d;
+}
+
+
+/* PROGRESS */
+
+.process-progress-heading {
+    display: flex;
+    justify-content: space-between;
+    color: #887995;
+    font-size: 11px;
+    margin-bottom: 9px;
+}
+
+.process-progress-bg {
+    height: 8px;
+    background: #f0eaf6;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.process-progress-fill {
+    height: 100%;
+    border-radius: 20px;
+    transition: width 0.6s ease;
+    background: #8056B8;
+}
+
+
+/* EMPTY STATE */
+
+.empty-process-message {
+    background: white;
+    padding: 40px;
+    border-radius: 16px;
+    text-align: center;
+    color: #9988a7;
+    grid-column: 1 / -1;
+}
+
+.empty-process-message i {
+    font-size: 40px;
+    margin-bottom: 15px;
+    color: #b99bda;
+}
+
+.empty-process-message h3 {
+    color: #56377F;
+    margin-bottom: 8px;
+}
+
+
+@media (max-width: 750px) {
+
+    .process-cards-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .create-process-form {
+        flex-direction: column;
+    }
+
+    .create-process-form button {
+        width: 100%;
+    }
+
+}
